@@ -481,6 +481,7 @@ function paintStore(ctx, state, frame) {
   ctx.fill();
   ctx.fillStyle = PALETTE.ink;
   ctx.font = '11px Georgia, serif';
+  ctx.textAlign = 'left';
   ctx.fillText('THE ROCKS — 1887', 995, 242);
   paintDoor(ctx, 480, 460, 160, 144);
   paintVignette(ctx);
